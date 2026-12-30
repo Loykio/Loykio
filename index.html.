@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>LOYKIO</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+background: linear-gradient(135deg,#10164b,#6928b5,#087cbd);
+color:white;
+font-family:Arial;
+text-align:center;
+padding:70px 15px;
+}
+h1 {font-size:45px;}
+p {font-size:19px;}
+button {
+padding:15px 30px;
+border:0;
+border-radius:25px;
+background:#16d6c1;
+font-weight:bold;
+}
+</style>
+</head>
+<body>
+<h1>🌍 LOYKIO</h1>
+<h2>Welcome to LOYKIO</h2>
+<p>Connect. Share. Discover. Stay Safe.</p>
+<button>Join LOYKIO</button>
+</body>
+</html>
